@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CivicPath</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" class="logo">
+    <div>
+      <h1>CivicPath</h1>
+      <p>One life event, one clear path</p>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Your Guide to Government Services</h2>
+  <p>Select a life event to get started</p>
+</section>
+
+<div class="container">
+
+  <!-- Home Section -->
+  <div id="home">
+    <div class="grid">
+      <div class="card" onclick="showServices('birth')">
+        <img src="https://cdn-icons-png.flaticon.com/512/709/709496.png">
+        <h3>Birth</h3>
+      </div>
+
+      <div class="card" onclick="showServices('marriage')">
+        <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png">
+        <h3>Marriage</h3>
+      </div>
+
+      <div class="card" onclick="showServices('job')">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+        <h3>Employment</h3>
+      </div>
+
+      <div class="card" onclick="showServices('retirement')">
+        <img src="https://cdn-icons-png.flaticon.com/512/1946/1946436.png">
+        <h3>Retirement</h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <div id="services" class="hidden">
+    <button class="back" onclick="goHome()">← Back</button>
+    <h2 id="eventTitle"></h2>
+    <div id="serviceList" class="grid"></div>
+  </div>
+
+  <!-- Details Section -->
+  <div id="details" class="hidden">
+    <button class="back" onclick="backToServices()">← Back</button>
+    <h2 id="serviceName"></h2>
+
+    <div class="info-box">
+      <h3>Required Documents</h3>
+      <ul id="documents"></ul>
+    </div>
+
+    <div class="info-box">
+      <h3>Steps to Apply</h3>
+      <ol id="steps"></ol>
+    </div>
+
+    <button class="apply-btn" onclick="alert('Redirecting to official portal...')">
+      Apply Now
+    </button>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 CivicPath | Digital Governance Prototype</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

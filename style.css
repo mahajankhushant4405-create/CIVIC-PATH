@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #ff9933, white, #138808);
+  padding: 15px;
+  border-bottom: 3px solid #1e3a8a;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+}
+
+.logo {
+  width: 50px;
+}
+
+header h1 {
+  margin: 0;
+  color: #1e3a8a;
+}
+
+header p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 30px 20px;
+}
+
+/* Layout */
+.container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: #e8f0ff;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.apply-btn {
+  background: #138808;
+  color: white;
+  font-size: 16px;
+}
+
+.back {
+  background: #1e3a8a;
+  color: white;
+}
+
+/* Info boxes */
+.info-box {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e3a8a;
+  color: white;
+  margin-top: 30px;
+}
